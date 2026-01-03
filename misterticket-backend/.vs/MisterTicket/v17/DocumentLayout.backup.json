@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\rouda\\onedrive - helb prigogine\\documents\\q5\\dot_net\\misterticket\\misterticket.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\rouda\\onedrive - helb prigogine\\documents\\q5\\dot_net\\misterticket\\misterticket.api\\services\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\services\\venueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\rouda\\onedrive - helb prigogine\\documents\\q5\\dot_net\\misterticket\\misterticket.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\rouda\\onedrive - helb prigogine\\documents\\q5\\dot_net\\misterticket\\misterticket.api\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|c:\\users\\rouda\\onedrive - helb prigogine\\documents\\q5\\dot_net\\misterticket\\misterticket.api\\dtos\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE1103AB-B25D-41E0-87CE-595252531022}|MisterTicket.Api\\MisterTicket.Api.csproj|solutionrelative:misterticket.api\\dtos\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Program.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Program.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAAIUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T19:47:09.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAqwBMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T15:24:40.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VenuesController.cs",
+              "DocumentMoniker": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Controllers\\VenuesController.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Controllers\\VenuesController.cs",
+              "ToolTip": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Controllers\\VenuesController.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Controllers\\VenuesController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAQwHwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T14:54:56.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SeatDto.cs",
+              "DocumentMoniker": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Dtos\\SeatDto.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Dtos\\SeatDto.cs",
+              "ToolTip": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Dtos\\SeatDto.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Dtos\\SeatDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T20:52:06.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VenueService.cs",
+              "DocumentMoniker": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Services\\VenueService.cs",
+              "RelativeDocumentMoniker": "MisterTicket.Api\\Services\\VenueService.cs",
+              "ToolTip": "C:\\Users\\rouda\\OneDrive - HELB PRIGOGINE\\Documents\\q5\\dot_net\\MisterTicket\\MisterTicket.Api\\Services\\VenueService.cs",
+              "RelativeToolTip": "MisterTicket.Api\\Services\\VenueService.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAwwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T19:33:56.196Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
